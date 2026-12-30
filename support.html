@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support for Lodged</title>
+<meta name="description" content="Help with Lodged: how to reach us, points that look wrong, deadlines, reminders, moving to a new device, purchases and refunds.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lodged">
+<meta property="og:title" content="Support for Lodged">
+<meta property="og:description" content="Help with Lodged: how to reach us, points that look wrong, deadlines, reminders, moving to a new device, purchases and refunds.">
+<meta name="theme-color" content="#f3f5f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://lodged.aagstudios.com/support.html">
+<meta property="og:url" content="https://lodged.aagstudios.com/support.html">
+<meta property="og:image" content="https://lodged.aagstudios.com/assets/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<style>
+/* Lodged. The page wears the app's own colours, so the pieces of the app sit on it without a frame. */
+:root {
+  color-scheme: light dark;
+  --page: #f3f5f5; --surface: #fff; --ink: #0a1416; --muted: #5a6769; --line: #dde3e3; --quiet: #e4e9e9;
+  --teal: #0b6b7a; --teal-fill: #0b6b7a; --teal-soft: #e0f2f4; --alert: #d6183a; --gain: #0a7d38; --bezel: #0a1416;
+  --deep-1: #0b2a30; --deep-2: #071a1e; --mint: #5eead4;
+  --text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  /* The rounded face the app uses for scores */
+  --display: ui-rounded, "SF Pro Rounded", var(--text);
+  --gap: clamp(4.5rem, 10vw, 8rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #000; --surface: #121819; --ink: #fff; --muted: #a4b0b2; --line: #263032; --quiet: #222b2d;
+    --teal: #5eead4; --teal-fill: #0e7c8c; --teal-soft: #0e2a2f; --alert: #ff6165; --gain: #30d158; --bezel: #2c3638;
+    --deep-1: #10353c; --deep-2: #0a2126;
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5.5rem; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.6 var(--text); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, dl, dd, table, picture { margin: 0; }
+p, li, dd { text-wrap: pretty; }
+ul, ol { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; text-wrap: balance; }
+h1 { font-size: clamp(2.9rem, 8vw, 5.5rem); line-height: .98; letter-spacing: -.03em; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.08; letter-spacing: -.02em; }
+h3 { font-size: 1.25rem; line-height: 1.3; letter-spacing: -.005em; }
+.wrap { max-width: 71rem; margin: 0 auto; padding: 0 1.25rem; }
+.lede { font-size: clamp(1.15rem, 2vw, 1.35rem); line-height: 1.5; color: var(--muted); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: -99rem; z-index: 9; padding: .75rem 1rem; background: var(--surface); color: var(--ink); }
+.skip:focus { left: .5rem; top: .5rem; }
+
+/* Top of every page */
+.nav { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--page) 84%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.5); backdrop-filter: blur(16px) saturate(1.5); }
+.nav .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .6rem; min-height: 3.75rem; color: var(--ink); font: 700 1.1875rem var(--display); text-decoration: none; }
+.brand img { border-radius: 23%; }
+.nav nav { display: flex; margin: 0 -.6rem; }
+.nav nav a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .6rem; color: var(--muted); font-size: .9375rem; text-decoration: none; white-space: nowrap; }
+.nav nav a:hover, .nav nav a[aria-current] { color: var(--ink); }
+.nav nav a[aria-current] { font-weight: 600; }
+
+/* Pieces of the app. A phone has an edge; a card is cut out and lies on the page. */
+.phone img { width: 100%; border: .5rem solid var(--bezel); border-radius: 14.5% / 6.9%; background: var(--page); }
+.card img { width: 100%; }
+.button { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0 1.75rem; border-radius: 99rem; background: var(--teal-fill); color: #fff; font-weight: 600; text-decoration: none; }
+.button:hover { background: color-mix(in srgb, var(--teal-fill) 85%, #000); }
+.soon { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0 1.75rem; border-radius: 99rem; background: var(--teal-soft); color: var(--teal); font-weight: 600; }
+.todo { padding: .1rem .5rem; border-radius: .4rem; background: #ffe9a8; color: #3d2e00; font-weight: 600; }
+
+/* First screen */
+.hero { overflow: hidden; }
+.hero .wrap { display: grid; gap: 3rem; padding-top: clamp(2.5rem, 7vw, 5rem); }
+.hero .lede { max-width: 33rem; margin: 1.75rem 0 2rem; }
+.hero small { display: block; margin-top: 1rem; color: var(--muted); font-size: .9375rem; }
+.hero-phones { display: flex; justify-content: center; max-height: min(31rem, 92vw); }
+.hero-phones .phone { flex: 0 0 min(56%, 17.5rem); }
+.hero-phones .phone:last-child { margin: clamp(3rem, 12vw, 5.5rem) -12% 0 0; order: -1; }
+.hero-phones .phone:first-child { z-index: 1; }
+@media (min-width: 60rem) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+  .hero .wrap > div:first-child { padding-bottom: 3.5rem; }
+  .hero-phones { justify-content: flex-end; }
+}
+
+/* The way to a visa, as one line down the page. It is the app's own Steps card, grown to the size of a page. */
+.journey { position: relative; padding: var(--gap) 0 0; background: var(--page); border-top: 1px solid var(--line); }
+.journey-head { max-width: 42rem; margin-bottom: clamp(3rem, 7vw, 5rem); }
+.journey-head p { margin-top: 1rem; color: var(--muted); }
+.stops { --node: 2.25rem; position: relative; display: grid; gap: var(--gap); }
+/* Each piece of line runs from one step to the next. */
+.stop:not(.last)::after { content: ""; position: absolute; left: calc(var(--node) / 2 - 1.5px); top: calc(var(--node) / 2); width: 3px; height: calc(100% + var(--gap)); background: linear-gradient(var(--teal-fill), var(--teal-fill)) no-repeat 0 0 / 100% 100%, var(--quiet); }
+.stop { position: relative; display: grid; gap: 2rem; padding-left: calc(var(--node) + 1.25rem); }
+.stop::before { content: ""; position: absolute; z-index: 1; left: 0; top: .2rem; width: var(--node); height: var(--node); border-radius: 50%; box-shadow: 0 0 0 .4rem var(--page);
+  background: var(--teal-fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M11 18.5l5 5 9.5-10.5' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.stop h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
+.stop p { margin-top: 1rem; max-width: 32rem; color: var(--muted); }
+.stop .more { font-weight: 600; }
+.stop-shot { max-width: 27rem; }
+.stop-shot .card + .card { margin-top: .5rem; }
+.stop-shot .card { display: block; }
+@media (min-width: 60rem) {
+  .stops { --node: 3rem; }
+  .stop { grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); column-gap: clamp(3rem, 7vw, 6rem); align-items: center; }
+  .stop > div:first-child { align-self: start; padding-top: .3rem; }
+}
+.stop.last { padding-bottom: 0; }
+.stop.last::before { background-color: var(--mint); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M11 18.5l5 5 9.5-10.5' fill='none' stroke='%23071a1e' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+/* The line fills as the page is read, where the browser can do that without a script. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Reached when it passes a line a third from the bottom of the window */
+    .stop::before, .stop:not(.last)::after { animation: reach linear both; animation-timeline: view(block auto 34%); animation-range: entry-crossing 0% entry-crossing 100%; }
+    .stop:not(.last)::after { animation-name: fill; }
+  }
+}
+@keyframes fill { from { background-size: 100% 0, auto; } to { background-size: 100% 100%, auto; } }
+@keyframes reach { from { background-color: var(--quiet); background-size: 0 0; background-position: center; background-repeat: no-repeat; } }
+
+/* Sections after the line */
+.section { padding: var(--gap) 0; }
+.section + .section { padding-top: 0; }
+.section-head { max-width: 42rem; margin-bottom: 2.5rem; }
+.section-head p { margin-top: 1rem; color: var(--muted); }
+.also { display: grid; gap: 0 3.5rem; }
+.also li { padding: 1.25rem 0; border-top: 1px solid var(--line); }
+.also p { margin-top: .25rem; color: var(--muted); }
+@media (min-width: 48rem) { .also { grid-template-columns: 1fr 1fr; } }
+.deep { padding: clamp(2rem, 6vw, 4.5rem); border-radius: clamp(1.75rem, 4vw, 2.75rem); background: linear-gradient(135deg, var(--deep-1), var(--deep-2)); color: #fff; }
+.deep h2 { max-width: 16em; }
+.deep ul { display: grid; gap: 1.75rem 3rem; margin-top: 2.5rem; }
+.deep li p, .deep > p { margin-top: .35rem; color: rgba(255, 255, 255, .74); }
+.deep a { color: var(--mint); }
+@media (min-width: 48rem) { .deep ul { grid-template-columns: repeat(3, 1fr); } }
+.split { display: grid; gap: 2.5rem; }
+.split p { margin-top: 1rem; color: var(--muted); }
+@media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: 5rem; } }
+.end { padding-bottom: var(--gap); text-align: center; }
+.end img { margin: 0 auto 1.5rem; border-radius: 23%; }
+.end p { margin: 1rem auto 1.75rem; max-width: 30rem; color: var(--muted); }
+.end .soon { margin: 0 auto; color: var(--teal); }
+
+/* Tables */
+.table { overflow-x: auto; background: var(--surface); border-radius: 1.625rem; padding: .35rem 1.35rem; }
+table { width: 100%; border-collapse: collapse; font-size: .9688rem; line-height: 1.4; }
+th, td { padding: .9rem 1rem .9rem 0; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+thead th { border-top: 0; color: var(--muted); font-size: .875rem; font-weight: 600; white-space: nowrap; }
+tbody th { font-weight: 600; }
+.no, .closed { color: var(--muted); }
+.closed, .limited, .open { white-space: nowrap; }
+.closed { color: var(--alert); }
+.open { color: var(--gain); }
+.limited { color: var(--ink); }
+@media (max-width: 40rem) { .states th:nth-child(2), .states td:nth-child(2) { display: none; } }
+.plans th:first-child { width: 48%; }
+.plans td:nth-child(2) { width: 18%; }
+
+/* Inner pages */
+.page-head { padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(2rem, 5vw, 3.5rem); }
+.page-head h1 { max-width: 14em; font-size: clamp(2.5rem, 6vw, 4.25rem); line-height: 1; }
+.page-head .lede { max-width: 38rem; margin-top: 1.25rem; }
+.doc { padding-bottom: var(--gap); }
+.toc { display: none; }
+.toc a, .toc-small a { display: block; padding: .4rem 0; color: var(--muted); font-size: .9375rem; line-height: 1.35; text-decoration: none; }
+.toc a:hover { color: var(--ink); text-decoration: underline; }
+.toc-small { margin-bottom: 2.5rem; padding: 0 1.25rem; border-radius: 1.25rem; background: var(--surface); }
+.toc-small summary { min-height: 3.25rem; line-height: 3.25rem; font-weight: 600; cursor: pointer; }
+.toc-small ol { padding-bottom: .75rem; }
+.toc-small a { padding: .65rem 0; }
+@media (min-width: 60rem) {
+  .doc { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: 4.5rem; align-items: start; }
+  .toc { display: block; position: sticky; top: 5.5rem; }
+  .toc-small { display: none; }
+}
+.prose > section { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
+.prose > section:last-child { padding-bottom: 0; }
+.prose h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.prose h3 { margin-top: 2rem; }
+.prose p, .prose > section > ul, .prose .list { max-width: 40rem; margin-top: 1rem; }
+.prose > section > ul, .prose .list { padding-left: 1.2rem; list-style: disc; }
+.prose li { margin-top: .4rem; }
+.prose li::marker { color: var(--muted); }
+.prose .table { margin-top: 1.5rem; }
+.with-phone { display: grid; gap: 2rem; }
+.with-phone .phone { width: min(100%, 17rem); }
+@media (min-width: 48rem) { .with-phone { grid-template-columns: minmax(0, 1fr) 16rem; column-gap: 3.5rem; align-items: start; } }
+.notice { padding: .7rem 1rem; border-radius: 1rem; background: var(--teal-soft); font-size: .9375rem; }
+.state-list > section { margin-top: 1.5rem; padding: 1.5rem; border-radius: 1.625rem; background: var(--surface); }
+.state-list h3 { margin-top: 0; font-size: 1.5rem; }
+.facts { display: grid; gap: 1rem 2rem; margin-top: 1.25rem; font-size: .9375rem; }
+.facts dt { color: var(--muted); }
+.facts dd { font-weight: 600; }
+@media (min-width: 48rem) { .facts { grid-template-columns: repeat(3, 1fr); } }
+.contact { padding: 1.5rem; border-radius: 1.625rem; background: var(--surface); max-width: 40rem; margin-top: 1.25rem; }
+.contact strong { font-size: 1.25rem; }
+.contact p { margin-top: .5rem; color: var(--muted); }
+
+/* Last on every page */
+.footer { padding: 3rem 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+.footer p { max-width: 46rem; margin-top: .75rem; }
+.footer-top { display: grid; gap: 1.5rem; margin-bottom: 2rem; }
+.footer .footer-line { max-width: 22rem; margin: 0; color: var(--ink); font-size: 1rem; }
+.footer nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
+.footer li a { display: inline-flex; align-items: center; min-height: 2.25rem; color: var(--muted); font-size: .9375rem; text-decoration: none; }
+.footer li a:hover { color: var(--ink); text-decoration: underline; }
+@media (min-width: 48rem) { .footer-top { grid-template-columns: 1fr auto; } }
+@media print { .nav, .toc, .toc-small, .footer nav, .skip { display: none; } .doc { display: block; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="./"><img src="assets/icon-64.png" alt="" width="32" height="32">Lodged</a>
+<nav aria-label="Site">
+<a href="features.html">Features</a>
+<a href="states.html">States</a>
+<a href="pro.html">Free and Pro</a>
+<a href="support.html" aria-current="page">Support</a>
+</nav>
+</div>
+</header>
+<main id="content">
+<header class="page-head"><div class="wrap"><h1>Support</h1><p class="lede">Answers to common questions, and an address for everything else.</p></div></header><div class="wrap doc"><details class="toc-small"><summary>On this page</summary><ol><li><a href="#contact">Contact</a></li><li><a href="#scores">Points and states</a></li><li><a href="#using">Using the app</a></li><li><a href="#devices">Your data and devices</a></li><li><a href="#purchases">Purchases</a></li><li><a href="#requirements">Requirements</a></li></ol></details><nav class="toc" aria-label="On this page"><ol><li><a href="#contact">Contact</a></li><li><a href="#scores">Points and states</a></li><li><a href="#using">Using the app</a></li><li><a href="#devices">Your data and devices</a></li><li><a href="#purchases">Purchases</a></li><li><a href="#requirements">Requirements</a></li></ol></nav><div class="prose">
+<section id="contact">
+<h2>Contact</h2>
+<div class="contact">
+<strong><a href="mailto:naativocab@gmail.com">naativocab@gmail.com</a></strong>
+<p>Say which device you use and the version at the bottom of Settings. Please leave out your EOI number, TRN and passport details. We do not need them to help.</p>
+</div>
+</section>
+
+<section id="scores">
+<h2>Points and states</h2>
+<h3>My score is different from the one in SkillSelect. Why?</h3>
+<p>Check the answers in Profile first. Work counts only as full years in the last 10, and only in your nominated occupation or one close to it. If the EOI is older, your age or work may have changed since. If the answers are right, the number in SkillSelect is the one that counts.</p>
+<h3>Why are there two scores?</h3>
+<p>A new points test replaces the current one on 1 July 2027. Until then Lodged shows both. A state’s nomination is worth 5 to 25 points in the new test. Which state gets how many is not announced, so that total is a range.</p>
+<h3>A state is open again, but Lodged says it is closed</h3>
+<p>What Lodged knows about each program is from 22 December 2026 and comes with the app. Trust the state’s own site, and please tell us.</p>
+<h3>Can you tell me which visa to apply for?</h3>
+<p>No. Lodged gives estimates and keeps track. For advice about your case, speak to a registered migration agent or an Australian lawyer. You can look up agents at <a href="https://www.mara.gov.au/">mara.gov.au</a>.</p>
+</section>
+
+<section id="using">
+<h2>Using the app</h2>
+<h3>The deadline is not the one in my invitation</h3>
+<p>Lodged starts from the usual number of days. Open the step you were invited in and change the date to apply by.</p>
+<h3>My reminders do not arrive</h3>
+<p>Open Settings in Lodged. If notifications are off for the app, it says so there, with a button that opens the right page. Reminders come at 9 in the morning, on the device where you turned them on.</p>
+<h3>Can I add a scan of my passport?</h3>
+<p>Not at the moment. Lodged keeps dates and details only.</p>
+<h3>Does it work offline?</h3>
+<p>Yes. Only new processing times and purchases need a connection.</p>
+</section>
+
+<section id="devices">
+<h2>Your data and devices</h2>
+<h3>How do I move to a new device?</h3>
+<p>In Settings, choose Save a Backup. On the new device choose Use My Data on the welcome screen, or Open a Backup in Settings.  A purchase moves with your Apple Account, not with the backup.</p>
+<h3>How do I delete everything?</h3>
+<p>In Settings, choose Erase Everything. Backup files you saved are yours to delete.</p>
+<h3>Can you recover my data?</h3>
+<p>No. We never have it. A backup file is the way to get it back.</p>
+</section>
+
+<section id="purchases">
+<h2>Purchases</h2>
+<h3>I paid, but Pro is not on</h3>
+<p>Open the Pro screen and choose Restore Purchases, with the Apple Account that paid. If the purchase needs somebody’s approval, Pro turns on by itself once it is given.</p>
+<h3>How do I cancel the yearly plan or get a refund?</h3>
+<p>Both go through Apple. <a href="pro.html#plans">Cancelling</a> and <a href="pro.html#refunds">refunds</a> are on the Free and Pro page.</p>
+</section>
+
+<section id="requirements">
+<h2>Requirements</h2>
+<p>iPhone or iPad with iOS or iPadOS 27, or a Mac with macOS 27. This site describes version 1.0.</p>
+</section>
+</div></div>
+</main>
+<footer class="footer">
+<div class="wrap">
+<div class="footer-top">
+<p class="footer-line">Lodged keeps track of applications for Australia’s 189, 190 and 491 skilled visas.</p>
+<nav aria-label="Everything on this site">
+<ul>
+<li><a href="features.html">Features</a></li>
+<li><a href="states.html">States</a></li>
+<li><a href="pro.html">Free and Pro</a></li>
+</ul>
+<ul>
+<li><a href="support.html">Support</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Use</a></li>
+</ul>
+</nav>
+</div>
+<p>Lodged gives estimates, not migration advice. It is not affiliated with the Department of Home Affairs or with any state or territory government.</p>
+<p>© 2026 AAG Studios, Victoria, Australia. Apple, iPhone, iPad, Mac and iCloud are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+</div>
+</footer>
+</body>
+</html>
